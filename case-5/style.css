@@ -1,0 +1,8 @@
+@font-face {
+    font-family: "Synergy Sans";
+    src: url("SynergySans-VF.ttf") format("truetype");
+    font-weight: 100 900;
+}
+body {
+    font-family: "Synergy Sans" , Arial, sans-serif;
+}
